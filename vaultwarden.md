@@ -31,7 +31,7 @@ J'ai évalué son dépôt GitHub le 4 décembre 2026 pour savoir si je l'install
 
 ### Suivi
 
-Je suis Vaultwarden avec le bouton *Watch* → *Custom* → *Releases* et *Security alerts* sur GitHub, et avec le flux RSS des versions dans mon lecteur : `https://github.com/dani-garcia/vaultwarden/releases.atom`.
+Je suis Vaultwarden avec le bouton *Watch* → *Custom* → *Releases* et *Security alerts* sur GitHub, et avec le flux RSS des versions via l'extension Feedbro : `https://github.com/dani-garcia/vaultwarden/releases.atom`.
 
 Faille étudiée : [CVE-2026-95814](./cve-2026-95814.md).
 
